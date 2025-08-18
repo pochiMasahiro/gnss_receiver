@@ -1,5 +1,5 @@
 NAME = test.vcd
-SRCS = tb.sv pipliened_multiplier.sv
+SRCS = ./gps.v ./demod.v ./cacode.v ./logger.v ./e1bcode.v ./sampler.v ./kiwi.gen.vh  ./t_latch.v ./XORCY.v ./MUXCY.v
 OBJS = a.out
 
 $(OBJS): $(SRCS)
